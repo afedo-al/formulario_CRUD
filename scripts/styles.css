@@ -1,0 +1,117 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #999;
+}
+
+h1 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 5px;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select {
+    width: 100%;
+    padding: 4px;
+    border: 1px solid #ccc;
+    margin-top: 3px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+}
+
+input[type="radio"] {
+    margin-right: 4px;
+}
+
+button,
+input[type="reset"] {
+    padding: 5px 10px;
+    border: 1px solid #666;
+    background-color: #e0e0e0;
+    cursor: pointer;
+}
+
+button:hover,
+input[type="reset"]:hover {
+    background-color: #ccc;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+th, td {
+    border: 1px solid #999;
+    text-align: center;
+    padding: 5px;
+}
+
+th {
+    background-color: #ddd;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #efefef;
+}
+
+.btn {
+    padding: 3px 6px;
+    margin: 2px;
+    border: 1px solid #666;
+    background-color: #e0e0e0;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ccc;
+}
+
+.text-center {
+    text-align: center;
+}
+
+hr {
+    margin: 10px 0;
+}
+
+.footer-basic {
+    margin-top: 20px;
+    padding: 10px 0;
+    text-align: center;
+    font-size: 13px;
+    color: #444;
+    border-top: 1px solid #999;
+    background: #f7f7f7;
+}
+.footer-basic p {
+    margin: 0;
+}
